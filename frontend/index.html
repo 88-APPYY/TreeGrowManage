@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌱 树苗生长系统</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="canvas-container">
+  <canvas id="three-canvas"></canvas>
+
+  <div class="ui-overlay">
+    <div class="top-bar">
+      <h1>🌱 树苗生长系统</h1>
+      <p>观察你的树苗从种子到大树的成长历程</p>
+    </div>
+
+    <!-- 树苗选择 -->
+    <div class="tree-selector">
+      <h3>🌿 选择树苗</h3>
+      <select id="treeSelect" onchange="selectTree(this.value)">
+        <option value="">-- 请选择 --</option>
+      </select>
+    </div>
+
+    <!-- 信息面板 -->
+    <div class="info-panel" id="infoPanel" style="display:none">
+      <h3 id="treeName">树苗名称</h3>
+      <div class="info-row">
+        <span class="label">品种</span>
+        <span class="value" id="treeSpecies">-</span>
+      </div>
+      <div class="info-row">
+        <span class="label">阶段</span>
+        <span class="value" id="treeStage">-</span>
+      </div>
+      <div class="info-row">
+        <span class="label">高度</span>
+        <span class="value" id="treeHeight">-</span>
+      </div>
+      <div class="info-row">
+        <span class="label">健康值</span>
+        <span class="value" id="treeHealth">-</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="healthBar" style="width:100%"></div>
+      </div>
+      <div class="info-row" style="margin-top:10px">
+        <span class="label">种植时间</span>
+        <span class="value" id="treePlanted" style="font-size:0.75rem">-</span>
+      </div>
+    </div>
+
+    <!-- 无树苗提示 -->
+    <div class="no-tree-msg" id="noTreeMsg">
+      <h2>🌱</h2>
+      <p>请前往管理系统添加树苗</p>
+    </div>
+
+    <!-- 操作按钮 -->
+    <div class="action-panel">
+      <button class="btn btn-water" onclick="doAction('water')" id="btnWater" disabled>💧 浇水</button>
+      <button class="btn btn-fertilize" onclick="doAction('fertilize')" id="btnFertilize" disabled>🌿 施肥</button>
+      <button class="btn btn-grow" onclick="doAction('grow')" id="btnGrow" disabled>⬆️ 促进生长</button>
+      <button class="btn btn-admin" onclick="location.href='admin.html'">⚙️ 管理系统</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.162.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.162.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="js/tree.js"></script>
+</body>
+</html>

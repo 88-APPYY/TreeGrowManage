@@ -1,0 +1,489 @@
+{
+  "trees": [
+    {
+      "id": 1,
+      "name": "??",
+      "species": "??",
+      "stage": 5,
+      "health": 100,
+      "height": 14.05,
+      "planted_at": "2026/4/29 20:33:05",
+      "updated_at": "2026/4/29 20:42:18",
+      "notes": "成长到大树"
+    },
+    {
+      "id": 2,
+      "name": "黄柏-001",
+      "species": "普通树苗",
+      "stage": 2,
+      "health": 100,
+      "height": 2.19,
+      "planted_at": "2026/4/29 20:42:52",
+      "updated_at": "2026/4/29 20:43:17",
+      "notes": "成长到幼苗"
+    }
+  ],
+  "records": [
+    {
+      "id": 1,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.1,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:10",
+      "note": "浇水"
+    },
+    {
+      "id": 2,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.1,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:11",
+      "note": "浇水"
+    },
+    {
+      "id": 3,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.1,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:11",
+      "note": "浇水"
+    },
+    {
+      "id": 4,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.15,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:12",
+      "note": "施肥"
+    },
+    {
+      "id": 5,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.2,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:12",
+      "note": "施肥"
+    },
+    {
+      "id": 6,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.25,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:13",
+      "note": "施肥"
+    },
+    {
+      "id": 7,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.3,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:13",
+      "note": "施肥"
+    },
+    {
+      "id": 8,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.35,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:13",
+      "note": "施肥"
+    },
+    {
+      "id": 9,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.4,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:13",
+      "note": "施肥"
+    },
+    {
+      "id": 10,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.45,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:14",
+      "note": "施肥"
+    },
+    {
+      "id": 11,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.5,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:14",
+      "note": "施肥"
+    },
+    {
+      "id": 12,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.55,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:15",
+      "note": "施肥"
+    },
+    {
+      "id": 13,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.6,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:15",
+      "note": "施肥"
+    },
+    {
+      "id": 14,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.65,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:15",
+      "note": "施肥"
+    },
+    {
+      "id": 15,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.7,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:15",
+      "note": "施肥"
+    },
+    {
+      "id": 16,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.75,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:15",
+      "note": "施肥"
+    },
+    {
+      "id": 17,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.8,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:16",
+      "note": "施肥"
+    },
+    {
+      "id": 18,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.85,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:16",
+      "note": "施肥"
+    },
+    {
+      "id": 19,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.9,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:16",
+      "note": "施肥"
+    },
+    {
+      "id": 20,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 0.95,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:16",
+      "note": "施肥"
+    },
+    {
+      "id": 21,
+      "tree_id": 1,
+      "stage": 1,
+      "height": 1,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:16",
+      "note": "施肥"
+    },
+    {
+      "id": 22,
+      "tree_id": 1,
+      "stage": 2,
+      "height": 2.1,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:17",
+      "note": "成长到幼苗"
+    },
+    {
+      "id": 23,
+      "tree_id": 1,
+      "stage": 3,
+      "height": 4.08,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:17",
+      "note": "成长到小树"
+    },
+    {
+      "id": 24,
+      "tree_id": 1,
+      "stage": 4,
+      "height": 7.64,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:18",
+      "note": "成长到成树"
+    },
+    {
+      "id": 25,
+      "tree_id": 1,
+      "stage": 5,
+      "height": 14.05,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:42:18",
+      "note": "成长到大树"
+    },
+    {
+      "id": 26,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.1,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:03",
+      "note": "浇水"
+    },
+    {
+      "id": 27,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.1,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:03",
+      "note": "浇水"
+    },
+    {
+      "id": 28,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.1,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:03",
+      "note": "浇水"
+    },
+    {
+      "id": 29,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.1,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:04",
+      "note": "浇水"
+    },
+    {
+      "id": 30,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.1,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:04",
+      "note": "浇水"
+    },
+    {
+      "id": 31,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.1,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:04",
+      "note": "浇水"
+    },
+    {
+      "id": 32,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.15,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:04",
+      "note": "施肥"
+    },
+    {
+      "id": 33,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.2,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:04",
+      "note": "施肥"
+    },
+    {
+      "id": 34,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.25,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:05",
+      "note": "施肥"
+    },
+    {
+      "id": 35,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.3,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:05",
+      "note": "施肥"
+    },
+    {
+      "id": 36,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.35,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:05",
+      "note": "施肥"
+    },
+    {
+      "id": 37,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.4,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:05",
+      "note": "施肥"
+    },
+    {
+      "id": 38,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.45,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:05",
+      "note": "施肥"
+    },
+    {
+      "id": 39,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.5,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:05",
+      "note": "施肥"
+    },
+    {
+      "id": 40,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.55,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:06",
+      "note": "施肥"
+    },
+    {
+      "id": 41,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.6,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:06",
+      "note": "施肥"
+    },
+    {
+      "id": 42,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.65,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:06",
+      "note": "施肥"
+    },
+    {
+      "id": 43,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.7,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:06",
+      "note": "施肥"
+    },
+    {
+      "id": 44,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.75,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:06",
+      "note": "施肥"
+    },
+    {
+      "id": 45,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.8,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:07",
+      "note": "施肥"
+    },
+    {
+      "id": 46,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.85,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:07",
+      "note": "施肥"
+    },
+    {
+      "id": 47,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.9,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:07",
+      "note": "施肥"
+    },
+    {
+      "id": 48,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 0.95,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:07",
+      "note": "施肥"
+    },
+    {
+      "id": 49,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 1,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:08",
+      "note": "施肥"
+    },
+    {
+      "id": 50,
+      "tree_id": 2,
+      "stage": 1,
+      "height": 1.05,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:09",
+      "note": "施肥"
+    },
+    {
+      "id": 51,
+      "tree_id": 2,
+      "stage": 2,
+      "height": 2.19,
+      "health": 100,
+      "recorded_at": "2026/4/29 20:43:17",
+      "note": "成长到幼苗"
+    }
+  ],
+  "nextTreeId": 3,
+  "nextRecordId": 52
+}

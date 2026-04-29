@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌿 树苗管理系统</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="admin-layout">
+  <!-- 侧边栏 -->
+  <div class="sidebar">
+    <div class="logo">
+      <h2>🌿 树苗管理</h2>
+      <p>Tree Growth System</p>
+    </div>
+    <a class="nav-item active" onclick="showPage('dashboard')">📊 数据概览</a>
+    <a class="nav-item" onclick="showPage('trees')">🌱 树苗列表</a>
+    <a class="nav-item" onclick="showPage('records')">📋 成长记录</a>
+    <a class="nav-item" onclick="location.href='index.html'" style="margin-top:auto">🌳 3D展示</a>
+  </div>
+
+  <!-- 主内容 -->
+  <div class="main-content" id="mainContent">
+    <!-- 由JS渲染 -->
+  </div>
+</div>
+
+<!-- 新增/编辑树苗弹窗 -->
+<div class="modal-overlay" id="treeModal">
+  <div class="modal">
+    <h3 id="modalTitle">新增树苗</h3>
+    <div class="form-group">
+      <label>名称 *</label>
+      <input type="text" id="fName" placeholder="给你的树苗起个名字">
+    </div>
+    <div class="form-group">
+      <label>品种</label>
+      <select id="fSpecies">
+        <option>普通树苗</option>
+        <option>橡树</option>
+        <option>松树</option>
+        <option>樱花树</option>
+        <option>竹子</option>
+        <option>枫树</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>备注</label>
+      <textarea id="fNotes" placeholder="记录一些信息..."></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-sm" onclick="closeModal()" style="background:#1a2a1a;color:#88aa88">取消</button>
+      <button class="btn btn-sm btn-primary" onclick="saveTree()">保存</button>
+    </div>
+  </div>
+</div>
+
+<!-- 成长记录弹窗 -->
+<div class="modal-overlay" id="recordModal">
+  <div class="modal">
+    <h3>📋 成长记录 - <span id="recordTreeName"></span></h3>
+    <div class="records-list" id="recordsList"></div>
+    <div class="modal-actions">
+      <button class="btn btn-sm" onclick="closeRecordModal()" style="background:#1a2a1a;color:#88aa88">关闭</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/admin.js"></script>
+</body>
+</html>
